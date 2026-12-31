@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "Scout Troop App",
+    "slug": "scout-troop-app",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "scouttroopapp",
+    "ios": {
+      "bundleIdentifier": "org.example.troopapp",
+      "buildNumber": "2",
+      "supportsTablet": false,
+      "icon": "./assets/icon.png",
+      "infoPlist": {
+        "CFBundleDisplayName": "Troop Scouts",
+        "CFBundleName": "Troop Scouts",
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSCameraUsageDescription": "Troop 789 uses the camera when a scout adds a photo in the Scout Portal.",
+        "NSMicrophoneUsageDescription": "Troop 789 uses the microphone when a scout records audio in the Scout Portal.",
+        "NSPhotoLibraryUsageDescription": "Troop 789 uses the photo library when a scout attaches a picture in the Scout Portal."
+      }
+    },
+    "plugins": [
+      "./plugins/withTroopApp",
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "deploymentTarget": "17.0"
+          }
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#F5EFE0",
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200
+        }
+      ]
+    ],
+    "extra": {
+      "portalUrl": "https://example.org/scouts/",
+      "troop": "example"
+    }
+  }
+}

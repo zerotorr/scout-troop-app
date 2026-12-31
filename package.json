@@ -1,0 +1,33 @@
+{
+  "name": "scout-troop-app",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.ts",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "expo start",
+    "ios": "expo run:ios --device --configuration Release --no-bundler",
+    "ios:debug": "expo run:ios --device",
+    "prebuild": "expo prebuild --platform ios",
+    "icons": "python3 scripts/generate-app-icons.py",
+    "test": "tsx --test src/portalPolicy.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "expo": "~58.0.22",
+    "expo-build-properties": "~58.0.12",
+    "expo-splash-screen": "~58.0.12",
+    "expo-status-bar": "~58.0.4",
+    "react": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-safe-area-context": "~5.10.1",
+    "react-native-webview": "14.0.1"
+  },
+  "devDependencies": {
+    "@types/react": "~19.3.0",
+    "tsx": "^4.23.15",
+    "typescript": "~6.0.3"
+  }
+}
